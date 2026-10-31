@@ -1,4 +1,4 @@
-# ☁️ Virtualização Bare-Metal vs Containerização em Nuvem
+# ☁️ Virtualização Bare-Metal vs Conteinerização em Nuvem
 
 Uma das principais finalidades do **cloud-so-app** é permitir a análise comparativa entre a execução em hardware físico local e contêineres virtualizados em provedores Cloud PaaS.
 
