@@ -5,7 +5,7 @@ O **`cloud-so-app`** é um console executivo de telemetria e diagnóstico do Sis
 ### 📍 Navegação Rápida pela Wiki
 
 * 🧠 **[Conceitos de SO e Kernel](./Conceitos-de-SO-e-Kernel)**: Chamadas de sistema (*System Calls*), gerenciamento de processos (PCB) e escalonamento de CPU.
-* ☁️ **[Virtualização vs Containerização](./Virtualizacao-vs-Containerizacao)**: Análise comparativa dos dados coletados entre ambiente local (Windows) e nuvem (Linux LXC/Docker).
+* ☁️ **[Virtualização Bare‐Metal x Conteinerização em Nuvem](./Virtualizacao-vs-Containerizacao)**: Análise comparativa dos dados coletados entre ambiente local (Windows) e nuvem (Linux LXC/Docker).
 * 🎨 **[Guia de Estilização](./Guia-Estilizacao-Vintage)**: Arquitetura CSS3 CRT, paleta de cores teletipo e biblioteca de ícones SVG.
 * 🛠️ **[Troubleshooting e FAQ](./Troubleshooting-e-FAQ)**: Solução de problemas comuns de portas, permissões e variáveis de ambiente.
 
