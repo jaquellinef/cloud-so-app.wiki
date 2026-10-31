@@ -11,11 +11,11 @@ Uma das principais finalidades do **cloud-so-app** é permitir a análise compar
 | **Hostname** | Nome da Máquina Física (`DESKTOP-...`) | Hash do Contêiner (`srv-db2ff...`) | Hash do Contêiner (`5f456e...`) |
 | **Núcleos de CPU** | Processador Local (ex: 12 vCPUs) | CPU Virtual Compartilhada (8 vCPUs) | CPU de Datacenter (48 vCPUs) |
 | **Memória RAM** | Alocação da Placa-Mãe Local | Quota Limite do Contêiner (~30 GB Host) | Quota Limite do Contêiner (~322 GB Host) |
-| **Ecrã / Display** | Placa de Vídeo Física (DirectX/WMI) | *Headless* (Virtual / Sem Display) | *Headless* (Virtual / Sem Display) |
+| **Tela / Display** | Placa de Vídeo Física (DirectX/WMI) | *Headless* (Virtual / Sem Display) | *Headless* (Virtual / Sem Display) |
 
-### 💡 Principais Conclusões de SO
+### 💡 Principais Conclusões
 
-1. **Abstração de Hardware:** Em plataformas Cloud PaaS, a aplicação não enxerga o hardware real diretamente, mas sim os limites alocados pela camada de virtualização do contêiner.
-2. **Tempo de Atividade (*Uptime*):** O *uptime* retornado na nuvem refere-se ao tempo de atividade do nó hospedeiro do datacenter, e não apenas ao contêiner da aplicação.
+1. **Abstração de Hardware:** Em plataformas Cloud PaaS, a aplicação não enxerga o hardware real diretamente, mas os limites alocados pela camada de virtualização do contêiner.
+2. **Tempo de Atividade (*Uptime*):** O *uptime* retornado na nuvem refere-se ao tempo de atividade do nó hospedeiro do datacenter, e não somente o contêiner da aplicação.
 
 ---
